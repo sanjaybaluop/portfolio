@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  color: #005f73;
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+.project-title {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+ul {
+  margin-top: 5px;
+  padding-left: 20px;
+}
+
+.contact {
+  font-size: 0.95em;
+  color: #666;
+}
